@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.atifasif.highwayracer",
+        "sha256_cert_fingerprints": ["DD:35:11:7B:52:C4:2A:ED:71:D0:7F:E0:19:A9:A4:EF:61:15:19:A5:D3:62:00:81:73:DE:8A:BD:BB:66:8F:1E"]
+      }
+    }]
